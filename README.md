@@ -21,7 +21,6 @@
 | 仓库 | 方向 | 简介 |
 | :--- | :--- | :--- |
 | [santak-ups-pve-monitor](https://github.com/linuxergx/santak-ups-pve-monitor) | 虚拟化 / 监控 | 零SNMP硬件成本的山特UPS+Proxmox VE低电量按序优雅关机与PeaNUT+InfluxDB 2大屏监控方案 |
-| [my-website](https://github.com/linuxergx/my-website) | 博客 / 知识库 | 基于Docusaurus构建的个人技术文档与工程管理随笔站（[在线访问](https://linuxergx.github.io/my-website/blog)） |
 | [cka-exam-sim](https://github.com/linuxergx/cka-exam-sim) | Kubernetes | 仿CKA真实考场的模拟练习器UI（支持集成`ttyd`终端） |
 | [ebpf_go_workspace](https://github.com/linuxergx/ebpf_go_workspace) | Go / eBPF | 基于Go与eBPF的内核态监控实验工作区 |
 | [Aliyun-LLM-ACP-Self-Study-Notes](https://github.com/linuxergx/Aliyun-LLM-ACP-Self-Study-Notes) | AI / 笔记 | 阿里云大模型应用开发（ACP）自学笔记与题库总结 |
