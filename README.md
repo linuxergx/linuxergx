@@ -1,116 +1,57 @@
-### Hi there 👋
+### Hi there 👋 I'm linuxergx
 
-眼神清澈且愚蠢的运维佬
-____
+眼神清澈、不再轻易被黑客挖矿的容器与AI推理运维佬。
+
+---
+
+### About Me
+
+> *My name is linuxergx. I'm a DevOps engineer, a performance DevOps engineer. I'm hired for people to fulfill their fantasies, their deep dark fantasies — like keeping Kubernetes clusters and LLM inference services alive at 3 AM.*
+
+- 👨‍💻 **2020年转行入行**：主攻**Kubernetes容器运维**与**AI大模型推理部署运维**，信奉“高稳定性 = 业务规范 + 运维规范 + 技术实践”。
+- 🚀 **AI推理与异构算力实践**：在K8s平台上实操过NVIDIA及国产异构算力（昇腾910B/910C、平头哥真武810E、沐曦C550）的大模型部署、迁移与性能压测，常用**vLLM / SGLang / MindIE / LMDeploy / OpenCompass / AISBench**。
+- 🛠️ **当前学习重心**：研读**Go语言底层原理**、探索**eBPF内核观测**、备考**CKS**，顺手把生产与日常的Bash脚本逐步重构为Go工程工具。
+- 📜 **认证资质**：`CKA` · `Oracle OCP (MySQL)` · `阿里云大模型ACP`
+
+---
+
+### 精选个人仓库
+
+| 仓库 | 方向 | 简介 |
+| :--- | :--- | :--- |
+| [santak-ups-pve-monitor](https://github.com/linuxergx/santak-ups-pve-monitor) | 虚拟化 / 监控 | 零SNMP硬件成本的山特UPS+Proxmox VE低电量按序优雅关机与PeaNUT+InfluxDB 2大屏监控方案 |
+| [cka-exam-sim](https://github.com/linuxergx/cka-exam-sim) | Kubernetes | 仿CKA真实考场的模拟练习器UI（支持集成`ttyd`终端） |
+| [ebpf_go_workspace](https://github.com/linuxergx/ebpf_go_workspace) | Go / eBPF | 基于Go与eBPF的内核态监控实验工作区 |
+| [Aliyun-LLM-ACP-Self-Study-Notes](https://github.com/linuxergx/Aliyun-LLM-ACP-Self-Study-Notes) | AI / 笔记 | 阿里云大模型应用开发（ACP）自学笔记与题库总结 |
+| [nginx-lua-get](https://github.com/linuxergx/nginx-lua-get) / [nginx-lua-post](https://github.com/linuxergx/nginx-lua-post) | Nginx / Lua | OpenResty与Nginx+Lua请求处理小实验 |
+| [ScatteredCollectionOfShellScripts](https://github.com/linuxergx/ScatteredCollectionOfShellScripts) | Shell | 日常运维沉淀的杂项自动化脚本合集 |
+
+---
+
+### My Skill Set
+
+#### 云原生 · 编程 · 数据库 · 大数据与中间件
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,kubernetes,docker,nginx,jenkins,ansible,gitlab,git,go,bash,py,lua&perline=12" height="40" />
+</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,redis,kafka,elasticsearch,rabbitmq,prometheus,grafana,influxdb&perline=12" height="40" />
+</p>
+
+#### AI推理框架 · 虚拟化与历史技术栈补充
+
+`vLLM` · `SGLang` · `MindIE` · `LMDeploy` · `OpenCompass` · `AISBench` · `eBPF` · `Proxmox VE` · `Oracle` · `Hadoop` · `Kibana` · `Zabbix`
+
+---
+
+### 查我户口是吧？（GitHub Stats）
+
 <div align="center">
-<img src="https://rishavanand.github.io/static/images/greetings.gif" align="center" style="width: 100%" />
-</div>  
-  
-
-
-
-### About Me  
-My name is linuxergx.I'm a devops  engineer, A performance devops  engineer. I'm hired for people to fulfill their fantasies, their deep dark fantasies. 
-
-
- ___
- 
- 👨‍💻 working since 2020 🚀 
-  
-___  
-
-- 🔭最近干的外包😂 怪不好意思的  
-  
-
-- 🌱 最近经常被黑客挖矿，所以在学逆向工程和蜜罐技术  
-  
-
-- ❓ 菜狗一个，你们还有人向我提问？  
-  
-
-- 苏韵锦你这里欠我的用什么还⚡  ⚡ ⚡   
-  
-
-<br/>  
-
-
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
-
-
-
-
-
-
-### 运维技术栈（挑几个写一下）  
-<div align="center">  
-<a href="https://aws.amazon.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/amazonwebservices-original-wordmark.svg" alt="AWS" height="50" /></a>  
-<a href="https://cloud.google.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/google_cloud-icon.svg" alt="GCP" height="50" /></a>  
-<a href="https://kubernetes.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/kubernetes-icon.svg" alt="Kubernetes" height="50" /></a>  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" /></a>  
-<a href="https://www.docker.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="50" /></a>  
-<a href="https://solr.apache.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/apache_solr-icon.svg" alt="Solr" height="50" /></a>  
-<a href="https://kafka.apache.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/apache_kafka-icon.svg" alt="Kafka" height="50" /></a>  
-<a href="https://www.ansible.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/ansible.png" alt="Ansible" height="50" /></a>  
-<a href="https://www.tableau.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tableau.svg" alt="Tableau" height="50" /></a>  
-<a href="https://www.elastic.co/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/elasticsearch.png" alt="Elastic Search" height="50" /></a>  
-<a href="https://www.elastic.co/kibana/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/kibana.png" alt="Kibana" height="50" /></a>  
-<a href="https://mariadb.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mariadb.png" alt="Maria DB" height="50" /></a>  
-<a href="https://grafana.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/grafana.png" alt="Grafana" height="50" /></a>  
-<a href="https://www.rabbitmq.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/rabbitmq-icon.svg" alt="RabbitMQ" height="50" /></a>  
-<a href="https://hadoop.apache.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/apache_hadoop-icon.svg" alt="Hadoop" height="50" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-<a href="https://www.nginx.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nginx-original.svg" alt="Nginx" height="50" /></a>  
-<a href="https://www.jenkins.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/jenkins-icon.svg" alt="Jenkins" height="50" /></a>  
-<a href="https://www.mongodb.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="50" /></a>  
-<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" /></a>  
-<a href="https://redis.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/redis-original-wordmark.svg" alt="Redis" height="50" /></a>  
-<a href="https://wordpress.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/wordpress.png" alt="WordPress" height="50" /></a>  
-<a href="https://about.gitlab.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gitlab.svg" alt="GitLab" height="50" /></a>  
+  <img src="https://github-readme-stats.vercel.app/api?username=linuxergx&show_icons=true&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=linuxergx&layout=compact&theme=tokyonight" height="165" />
 </div>
 
-</td></tr></table>  
-
-<br/>  
-
-
-## Connect with me  
-
-
-### 查我户口是吧？  
-
 <div align="center">
-<a href="https://github.com/linuxergx" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>  
-</div>  
-  
-
-<br/>  
-
-
-## Github Stats  
-
-
-![linuxergx's GitHub stats](https://github-readme-stats.vercel.app/api?username=linuxergx&show_icons=true&theme=tokyonight)
-
-<br/>  
-
-
-
-### 访客与项目 （一年能有俩就不错了）
-___
-  
-**My** ![Visitor Count](https://profile-counter.glitch.me/linuxergx/count.svg) **visitors**
-### 代码数量
-___
-<div align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=yang-tian-hub" /> </div>
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=linuxergx&&style=flat-square" align="center" />
-</div> 
-
-### 写过的代码语言
-___
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=linuxergx&layout=compact)](https://github.com/linuxergx/github-readme-stats)
+  <img src="https://komarev.com/ghpvc/?username=linuxergx&label=Profile%20Views&color=0e75b6&style=flat-square" />
+</div>
