@@ -10,7 +10,7 @@ ____
 
 
 ### About Me  
-My name is linuxergx. I'm 25 years old and I'm from China. I'm a devops  engineer, A performance devops  engineer. I'm hired for people to fulfill their fantasies, their deep dark fantasies. 
+My name is linuxergx.I'm a devops  engineer, A performance devops  engineer. I'm hired for people to fulfill their fantasies, their deep dark fantasies. 
 
 
  ___
